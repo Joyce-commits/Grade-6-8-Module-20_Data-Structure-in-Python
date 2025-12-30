@@ -1,0 +1,2 @@
+
+    print("Bad weather")
